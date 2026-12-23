@@ -1,0 +1,15 @@
+# Terraform state and settings hold your account details
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+.terraform/
+.build/
+
+# Identity provider metadata
+*.xml
+
+.env
+__pycache__/
+.DS_Store
