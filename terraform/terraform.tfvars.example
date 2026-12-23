@@ -1,0 +1,13 @@
+# Copy to terraform.tfvars and edit. Git ignores terraform.tfvars.
+
+region         = "us-east-1"
+allowed_emails = ["alice@example.com", "bob@example.com"]
+
+# Optional: let Terraform tag these instances for you
+# instance_ids = ["i-0123456789abcdef0"]
+
+# Add after the first apply, once you have made the SAML app (see README)
+# saml_metadata_file = "./idp-metadata.xml"
+
+# Optional: sign in from an app launcher tile
+# allow_idp_initiated = true
